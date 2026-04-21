@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/civicai-app/static/css/main.972bd819.css",
+    "main.js": "/civicai-app/static/js/main.89527ae7.js",
+    "index.html": "/civicai-app/index.html",
+    "main.972bd819.css.map": "/civicai-app/static/css/main.972bd819.css.map",
+    "main.89527ae7.js.map": "/civicai-app/static/js/main.89527ae7.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.972bd819.css",
+    "static/js/main.89527ae7.js"
+  ]
+}
